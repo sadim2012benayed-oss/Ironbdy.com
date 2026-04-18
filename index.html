@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EliteFit</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="navbar">
+  <h2>EliteFit</h2>
+  <button class="nav-btn" onclick="pay()">Upgrade</button>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>Train smarter. Get stronger.</h1>
+    <p>Online coaching with real results.</p>
+    <button class="primary" onclick="pay()">Start for $7</button>
+  </div>
+</section>
+
+<section class="dashboard">
+
+  <!-- FREE -->
+  <div class="panel">
+    <h3>Free Training</h3>
+    <p>Upload and watch your workouts</p>
+
+    <input type="file" id="videoUpload" accept="video/*">
+    <button onclick="uploadVideo()">Upload</button>
+
+    <div id="videoGallery"></div>
+  </div>
+
+  <!-- PREMIUM -->
+  <div class="panel premium">
+    <h3>Premium Coaching</h3>
+    <p>1-on-1 + live sessions</p>
+
+    <button onclick="pay()">Unlock Premium</button>
+    <button onclick="joinZoom()">Join Session</button>
+  </div>
+
+</section>
+<header class="navbar">
+  <h2>EliteFit</h2>
+
+  <div class="nav-actions">
+    <button onclick="openAuth()" class="nav-btn">Login</button>
+    <button onclick="pay()" class="nav-btn primary">Upgrade</button>
+  </div>
+</header>
+<div id="authModal" class="modal">
+  <div class="modal-content">
+    <h3>Welcome Back</h3>
+
+    <input type="email" id="email" placeholder="Email">
+    <input type="password" id="password" placeholder="Password">
+
+    <button onclick="login()">Login</button>
+    <button onclick="signup()">Sign Up</button>
+
+    <span onclick="closeAuth()" class="close">✖</span>
+  </div>
+</div>
+
+<script src="script.js"></script>
+<link rel="stylesheet" href="styles.css">
+<header class="navbar">
+  <h2>EliteFit</h2>
+  <p id="trialStatus"></p>
+
+
+</body>
+</html>
